@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FocusFlow Dashboard</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+
+            FocusFlow
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="guide.html">Guide</a></li>
+
+        </ul>
+
+        <button id="themeBtn">
+
+            🌙
+
+        </button>
+
+    </nav>
+
+
+
+    <header class="hero">
+
+    <h1 id="greeting">
+        Welcome!
+    </h1>
+
+    <p>
+        Stay productive every day with FocusFlow.
+    </p>
+
+</header>
+
+
+
+    <main class="dashboard">
+
+        <section class="card">
+
+    <h2>🕒 Live Clock</h2>
+
+    <h1 id="clock">
+        00:00:00
+    </h1>
+
+    <p id="date">
+        Loading date...
+    </p>
+
+</section>
+
+
+
+       <section class="card">
+
+    <h2>🍅 Pomodoro Timer</h2>
+
+    <h1 id="pomodoroTime">
+        25:00
+    </h1>
+
+    <p id="pomodoroStatus">
+        Work Session
+    </p>
+
+    <div class="progress">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+    <div class="button-group">
+
+        <button id="startPomodoro">
+            Start
+        </button>
+
+        <button id="pausePomodoro">
+            Pause
+        </button>
+
+        <button id="resetPomodoro">
+            Reset
+        </button>
+
+    </div>
+
+    <p>
+
+        Completed Sessions:
+        <span id="sessionCount">0</span>
+
+    </p>
+
+</section>
+
+
+
+        <section class="card">
+
+    <h2>⏱ Stopwatch</h2>
+
+    <h1 id="stopwatchDisplay">
+        00:00:00
+    </h1>
+
+    <div class="button-group">
+
+        <button id="startStopwatch">
+            Start
+        </button>
+
+        <button id="pauseStopwatch">
+            Pause
+        </button>
+
+        <button id="resetStopwatch">
+            Reset
+        </button>
+
+    </div>
+
+</section>
+
+
+
+        <section class="card">
+
+    <h2>✅ To-Do List</h2>
+
+    <div class="todo-input">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task">
+
+        <button id="addTaskBtn">
+            Add
+        </button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <p class="task-summary">
+        Total: <span id="totalTasks">0</span> |
+        Completed: <span id="completedTasks">0</span>
+    </p>
+
+</section>
+
+
+
+      <section class="card">
+
+    <h2>🎯 Daily Goals</h2>
+
+    <div class="goal-input">
+
+        <input
+            type="text"
+            id="goalInput"
+            placeholder="Add today's goal">
+
+        <button id="addGoalBtn">
+            Add
+        </button>
+
+    </div>
+
+    <ul id="goalList"></ul>
+
+    <div class="goal-progress">
+
+        <div id="goalProgressBar"></div>
+
+    </div>
+
+    <p>
+
+        <span id="goalCompleted">0</span> /
+        <span id="goalTotal">0</span>
+
+        Completed
+
+    </p>
+
+</section>
+
+<section class="card stats-card">
+
+    <h2>📊 Productivity Overview</h2>
+
+    <div class="stats">
+
+        <div class="stat-box">
+            <h3 id="statTasks">0</h3>
+            <p>Tasks</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 id="statGoals">0</h3>
+            <p>Goals</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 id="statSessions">0</h3>
+            <p>Sessions</p>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+
+    <footer>
+
+    <p>© 2026 FocusFlow Dashboard</p>
+
+    <p>
+        Developed by <strong>Farhana Forhad Mim</strong>
+    </p>
+
+</footer>
+
+
+
+<script src="js/clock.js"></script>
+<script src="js/app.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/pomodoro.js"></script>
+<script src="js/todo.js"></script>
+<script src="js/goals.js"></script>
+<script src="js/stopwatch.js"></script>
+<script src="js/stats.js"></script>
+
+
+</body>
+
+</html>
